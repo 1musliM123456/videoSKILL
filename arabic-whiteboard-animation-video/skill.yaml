@@ -1,0 +1,8 @@
+name: "arabic-whiteboard-animation-video"
+title: "Arabic Whiteboard Animation Video"
+description: "Create Arabic whiteboard animation videos synced scene-by-scene to a supplied voice recording: complete drawings on a cream #F7F7E9 background, realistic hand drawing in connected black lines on white, then a smooth transition into saturated colours, a completely static camera, and a clean end screen with no subscribe icons or view counts. Use whenever Mohamed asks for an Arabic whiteboard video (فيديو وايت بورد عربي) or a hand-drawn explainer synced to audio."
+category: "Video"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

@@ -1,0 +1,8 @@
+name: "antigravity-video-reference"
+title: "Antigravity Video Reference"
+description: "For Antigravity: when Mohamed sends a reference video and wants one like it, analyse the reference and report back, take the idea and script from Mohamed, improve the script and send it for his approval before building, then ask him to choose the voice: real Quran recitation supplied by Mohamed, or an AI-generated voice."
+category: "Video"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
