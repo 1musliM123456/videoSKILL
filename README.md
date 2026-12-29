@@ -1,14 +1,14 @@
-﻿# videoSKILL (Private Backup)
+# videoSKILL (Private Backup)
 
 Private archive of original, unmodified Maven skill packs (credit: **ماڤن | MAVEN**, @maven.iqq / @maveniqq).
 
 ## Files
-- 2.5D Maven FREE.zip
+- 2.5D-Maven-FREE.zip
 - maven-3d-v2-skill.zip
-- maven-counting-light (1).zip
+- maven-counting-light.zip
 - maven-craft.zip
 - maven-gta.zip
-- maven-islamic-2d (1).zip
+- maven-islamic-2d.zip
 - maven-map-v2.zip
 - maven-new-3d.zip
 - maven-reels.zip
